@@ -7,4 +7,5 @@ This is a solution to the [Pod request access landing page challenge on Frontend
 - Semantic HTML5 markup
 - CSS custom properties (Variables)
 - Flexbox
+- CSS Grid
 - Mobile-first workflow
