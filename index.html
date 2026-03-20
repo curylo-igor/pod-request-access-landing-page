@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/favicon-32x32.png"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Chivo:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+
+    <title>Frontend Mentor | Pod request access landing page</title>
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <img src="./assets/desktop/logo.svg" alt="Pod logo" />
+      </header>
+
+      <main class="hero">
+        <h1 class="hero-title">
+          <span class="text-green">Publish your podcasts</span> everywhere.
+        </h1>
+        <p class="hero-description">
+          Upload your audio to Pod with a single click. We’ll then distribute
+          your podcast to Spotify, Apple Podcasts, Google Podcasts, Pocket Casts
+          and more!
+        </p>
+        <div class="partners-logos">
+          <img src="./assets/desktop/spotify.svg" alt="Spotify logo" />
+          <img
+            src="./assets/desktop/apple-podcast.svg"
+            alt="Apple podcast logo"
+          />
+          <img
+            src="./assets/desktop/google-podcasts.svg"
+            alt="Google podcasts logo"
+          />
+          <img
+            src="./assets/desktop/pocket-casts.svg"
+            alt="Pocket Casts logo"
+          />
+        </div>
+        <form class="access-form" id="form" novalidate>
+          <div class="input-group">
+            <input
+              type="email"
+              id="email"
+              class="email-input"
+              placeholder="Email address"
+              required
+            />
+            <span class="error-message">Oops! Please check your email</span>
+          </div>
+          <button type="submit" class="submit-btn">Request Access</button>
+        </form>
+      </main>
+    </div>
+  </body>
+</html>
