@@ -105,10 +105,6 @@ body {
   gap: 8px;
 }
 
-/* .input-group {
-  
-} */
-
 .email-input {
   font-size: var(--text-preset-2);
   line-height: 200%;
@@ -275,6 +271,16 @@ body {
 
   .partners-logos img {
     height: 29px;
+  }
+
+  .input-group {
+    position: relative;
+  }
+
+  span {
+    position: absolute;
+    top: 125%;
+    left: 24px;
   }
 }
 
