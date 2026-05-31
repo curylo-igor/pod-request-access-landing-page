@@ -168,6 +168,7 @@ body {
 
   body {
     background-image: none;
+    position: relative;
   }
 
   .container {
@@ -179,7 +180,7 @@ body {
     position: relative;
   }
 
-  .container::after {
+  body::after {
     content: "";
     position: absolute;
     top: 0;
@@ -196,7 +197,7 @@ body {
     z-index: 1;
   }
 
-  .container::before {
+  body::before {
     content: "";
     position: absolute;
     width: 232px;
@@ -274,5 +275,62 @@ body {
 
   .partners-logos img {
     height: 29px;
+  }
+}
+
+@media (min-width: 1440px) {
+  body {
+    position: relative;
+  }
+
+  .container {
+    position: relative;
+    max-width: 1110px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 730px 1fr;
+    gap: 30px;
+    position: relative;
+    padding: 130px 0;
+    text-align: left;
+    z-index: 2;
+  }
+
+  .header {
+    position: relative;
+    width: 150px;
+    z-index: 3;
+  }
+
+  .hero {
+    width: 766px;
+  }
+
+  body::after {
+    content: "";
+    position: absolute;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: top right;
+    top: 153px;
+    right: 0;
+    width: 55%;
+    height: 664px;
+    background-image:
+      linear-gradient(rgba(18, 23, 37, 0.2), rgba(18, 23, 37, 0.2)),
+      url("./assets/desktop/image-host.jpg");
+    z-index: 0;
+  }
+
+  body::before {
+    content: "";
+    position: absolute;
+    width: 232px;
+    height: 104px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    right: 0;
+    bottom: 78px;
+    z-index: 2;
   }
 }
